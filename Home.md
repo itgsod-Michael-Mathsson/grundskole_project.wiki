@@ -13,6 +13,16 @@ Det finns flera anledningar till att besöka sidan och de är.
 +    För att ta reda på/dubbel kolla hur man sjukanmäler
 +    För att kolla schemat.
 
+Olika scenarios.
+
+**Scenario 1**
+Förälder med ett (eller flera) barn som nyligen börjat på skolan eller ett barn som sällan blir sjukt vill sjukanmäla sitt barn som är sjukt men kommer inte ihåg numret. Föräldern går då in på sidan och kollar upp vad numret till sjukanmälningen är.
+
+**Scenario 2**
+Förälder eller engagerad student går in på sidan för att skriva ut schemat.
+
+**Scenario 3**
+
 
 ### 1.3
 Sidan måste innehålla en en sida som listar all personal med deras kontaktuppgifter.
