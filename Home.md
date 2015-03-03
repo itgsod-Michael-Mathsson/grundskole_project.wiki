@@ -22,6 +22,12 @@ Förälder med ett (eller flera) barn som nyligen börjat på skolan eller ett b
 Förälder eller engagerad student går in på sidan för att skriva ut schemat.
 
 **Scenario 3**
+Förälder eller elev som behöver få tag på en viss lärare kan gå in på sidan för att kolla upp lärarens kontaktuppgifter.
+
+**Scenario 4**
+Förälder till ett barn på dagis kollar upp alla förskolor i närheten för att bestämma sig vilken de kommer att skicka sina barn till.
+
+**Scenario 5** Förälder eller elev går in på sidan för att kolla vad som händer på skolan just nu.
 
 
 ### 1.3
