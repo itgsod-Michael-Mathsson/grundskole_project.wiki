@@ -32,8 +32,13 @@ Förälder till ett barn på dagis kollar upp alla förskolor i närheten för a
 
 ### 1.3
 Sidan måste innehålla en en sida som listar all personal med deras kontaktuppgifter.
+
 sidan ska också innehålla en sida med information om skolan.
+
 En sida med skolnyheter.
+
 En sida med sjukanmälan/information om sjukanmälan.
+
 Ett schema kanske
+
 Det känns meningslöst att ha en tillbaks till startsidan knapp eftersom sidan inte är särskilt "djup". Om man vill gå tillbaks dit, vilket man troligtvis inte vill, så kan man lika gärna trycka på tillbaka knappen.
