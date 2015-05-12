@@ -42,7 +42,3 @@ En sida med sjukanmälan/information om sjukanmälan.
 Ett schema kanske
 
 Det känns meningslöst att ha en tillbaks till startsidan knapp eftersom sidan inte är särskilt "djup". Om man vill gå tillbaks dit, vilket man troligtvis inte vill, så kan man lika gärna trycka på tillbaka knappen.
-
-
-### 1.4
-(skriv varför vissa val är gjorda här)
